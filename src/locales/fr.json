@@ -1,0 +1,18 @@
+{
+  "pokedex": {
+    "title": "Pokédex",
+    "subtitle": "Découvrez tous les Pokémon",
+    "back": "← Retour au Pokédex",
+    "number": "#",
+    "types": "Types",
+    "physicalInfo": "Informations physiologiques",
+    "height": "Hauteur",
+    "weight": "Poids",
+    "statistics": "Statistiques",
+    "evolutions": "Évolutions",
+    "loading": "Chargement du Pokédex...",
+    "error": "Erreur lors du chargement des Pokémon",
+    "notFound": "Pokémon non trouvé",
+    "language": "Langue"
+  }
+}
